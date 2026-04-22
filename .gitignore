@@ -1,3 +1,7 @@
+# Large model files (exceed GitHub's 100MB limit - generate locally)
+similarity.pkl
+movie1_dict.pkl
+
 # Virtual environment
 .venv/
 venv/
